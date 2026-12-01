@@ -1,5 +1,10 @@
 PRÁCTICA N° 02 - CRUD CON FLASK Y MYSQL (INF-133)
 
+Nombre: Cabrera Carvajal Nuriel Ramiro
+C.I.: 9875445
+Paralelo: B
+Fecha: 30/11/26
+
 Requisitos:
 - Python 3.10 o superior
 - XAMPP (Apache y MySQL iniciados)
