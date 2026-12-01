@@ -1,0 +1,17 @@
+PRÁCTICA N° 02 - CRUD CON FLASK Y MYSQL (INF-133)
+
+Requisitos:
+- Python 3.10 o superior
+- XAMPP (Apache y MySQL iniciados)
+
+Pasos para ejecutar:
+1. Iniciar Apache y MySQL desde XAMPP.
+2. Abrir phpMyAdmin, crear la base de datos "academico" e importar el archivo SQL incluido en el proyecto (o ejecutar el script de creación de tablas).
+3. Abrir una terminal en la carpeta del proyecto y crear/activar el entorno virtual:
+   python -m venv venv
+   source venv/Scripts/activate   (en Windows Git Bash)
+4. Instalar dependencias:
+   pip install -r requirements.txt
+5. Ejecutar la aplicación:
+   python app.py
+6. Abrir en el navegador: http://127.0.0.1:5000
